@@ -20,7 +20,8 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--berry); outlin
 .skip { position: absolute; z-index: 3; left: 1rem; top: 1rem; padding: .65rem 1rem; background: white; transform: translateY(-180%); }
 .skip:focus { transform: none; }
 .masthead, .footer { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; padding-block: 1.3rem; }
-.wordmark { font: bold 2.15rem/.9 var(--serif); letter-spacing: -.09em; text-decoration: none; }
+.wordmark { display: inline-flex; align-items: center; gap: .52rem; font: bold 2.15rem/.9 var(--serif); letter-spacing: -.09em; text-decoration: none; }
+.wordmark img { width: 34px; height: 34px; border-radius: .52rem; flex: none; }
 nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.3rem); flex-wrap: wrap; }
 nav a { font-size: .92rem; font-weight: 650; text-decoration: none; }
 nav a:hover { text-decoration: underline; }
