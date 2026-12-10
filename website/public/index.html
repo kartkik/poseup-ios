@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PoseUp — Your photo coach for iPhone</title>
+  <meta name="description" content="Find a pose, get live direction, and bring home your best shot with PoseUp, an on-device photo coach for iPhone.">
+  <meta name="theme-color" content="#fbf5ef">
+  <meta property="og:title" content="PoseUp — Your photo coach for iPhone">
+  <meta property="og:description" content="Find your pose. Get live direction. Make it your shot.">
+  <link rel="icon" href="./assets/icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="./" aria-label="PoseUp home">poseup.</a>
+    <nav aria-label="Main navigation"><a href="#how">How it works</a><a href="#features">Features</a><a href="#faq">FAQ</a></nav>
+    <a class="button header-cta" href="#availability">For iPhone</a>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Your photo coach for iPhone</p>
+        <h1 id="hero-title">Make it <em>your shot.</em></h1>
+        <p class="intro">Find a pose you love. Get live direction as you frame it. Pick and polish your favorite, all in PoseUp.</p>
+        <a class="button" href="#how">See how it works</a>
+      </div>
+      <div class="hero-art">
+        <div class="hero-photo">
+          <img src="./assets/wall.jpg" alt="A woman in a burgundy outfit leaning against a stone wall">
+          <span class="frame-corners" aria-hidden="true"></span>
+          <p class="camera-cue"><span class="cue-dot" aria-hidden="true"></span> Relax your shoulders</p>
+        </div>
+        <figure class="hero-inset">
+          <img src="./assets/walk.jpg" alt="Two friends walking side by side">
+          <figcaption>Together poses</figcaption>
+        </figure>
+        <span class="art-caption">PoseUp camera illustration</span>
+      </div>
+    </section>
+
+    <section class="section wrap" id="how" aria-labelledby="how-title">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title">From idea to favorite.</h2>
+      <div class="workflow">
+        <figure class="workflow-image">
+          <img id="demo-image" src="./assets/rail.jpg" alt="A standing pose beside a railing" loading="lazy">
+          <figcaption id="demo-caption">Choose a reference for your shoot</figcaption>
+        </figure>
+        <div class="steps" aria-label="Explore the shooting workflow">
+          <details open data-image="./assets/rail.jpg" data-alt="A standing pose beside a railing" data-caption="Choose a reference for your shoot">
+            <summary>Find your pose</summary>
+            <p>Search 120 reference poses, filter by the kind of shoot, and save ideas you want to come back to.</p>
+          </details>
+          <details data-image="./assets/wall.jpg" data-alt="A woman leaning against a stone wall" data-caption="Frame the pose and follow the cue">
+            <summary>Get in the frame</summary>
+            <p>Open the guided camera. Use the pose outline, then follow live face and body cues as you adjust. Together poses offer framing guidance.</p>
+          </details>
+          <details data-image="./assets/walk.jpg" data-alt="Two friends taking a step as they talk" data-caption="Give yourself time to settle into the shot">
+            <summary>Take the shot</summary>
+            <p>Set a countdown or take a hands-free series on a tripod. Review the frames side by side before choosing your favorites.</p>
+          </details>
+          <details data-image="./assets/window.jpg" data-alt="A portrait lit from a nearby window" data-caption="Finish and save your pick">
+            <summary>Make it yours</summary>
+            <p>Compare the results, adjust light and color, crop the frame, and export your favorite to Photos.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-band" id="features" aria-labelledby="features-title">
+      <div class="section wrap">
+        <p class="eyebrow">Inside PoseUp</p>
+        <h2 id="features-title">A little direction goes a long way.</h2>
+        <div class="feature-grid">
+          <article><img src="./assets/walk.jpg" alt="" loading="lazy"><h3>Pose ideas for real shoots</h3><p>Browse solo, seated, mirror, movement, selfie, and together poses. Each reference gives you simple cues and framing tips.</p></article>
+          <article><img src="./assets/wall.jpg" alt="" loading="lazy"><h3>Live camera guidance</h3><p>See your face and body guides in the viewfinder, with one on-screen correction at a time.</p></article>
+          <article><img src="./assets/window.jpg" alt="" loading="lazy"><h3>Your best frames, in one place</h3><p>Review shots, compare portrait angles, and edit the version you want to keep.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap faq" id="faq" aria-labelledby="faq-title">
+      <div><p class="eyebrow">FAQ</p><h2 id="faq-title">Good to know.</h2><a class="text-link" href="./support/">PoseUp support</a></div>
+      <div class="questions">
+        <details><summary>What iPhone do I need?</summary><p>PoseUp is built for iPhone running iOS 18 or later.</p></details>
+        <details><summary>Can I shoot on my own?</summary><p>Yes. Use the countdown or hands-free series. Spoken coaching is optional, and supported on-device voice commands can pause or resume it.</p></details>
+        <details><summary>Can I use PoseUp without an internet connection?</summary><p>Pose references, camera guidance, and editing run on your iPhone. If your build requires sign-in, you need an internet connection to sign in first.</p></details>
+        <details><summary>Does PoseUp upload my photos?</summary><p>PoseUp processes photos and camera frames on your iPhone. If you sign in, your account is handled by Firebase Authentication. See the <a href="./privacy/">privacy policy</a> for details.</p></details>
+        <details><summary>How do I delete my account?</summary><p>In the app, go to <strong>You → Account → Delete account</strong> and reauthenticate. Account deletion preserves local photos, favorites, and anything you exported to Photos.</p></details>
+        <details><summary>Is there an Android version?</summary><p>PoseUp is currently built for iPhone. An Android release date hasn’t been announced.</p></details>
+      </div>
+    </section>
+
+    <section class="availability wrap" id="availability" aria-labelledby="availability-title">
+      <div><p class="eyebrow">PoseUp for iPhone</p><h2 id="availability-title">Ready when you are.</h2><p>Built for iOS 18 or later. A public download link hasn’t been announced.</p></div>
+      <a class="button button-light" href="./support/">View support</a>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <a class="wordmark" href="./" aria-label="PoseUp home">poseup.</a>
+    <nav aria-label="Footer navigation"><a href="./support/">Support</a><a href="./privacy/">Privacy policy</a><a href="./terms/">Terms</a></nav>
+    <small>© 2026 Neuware</small>
+  </footer>
+</body>
+</html>
